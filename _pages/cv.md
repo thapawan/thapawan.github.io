@@ -17,7 +17,7 @@ Education
 
 Work experience
 ======
-* Aug 2022- Current: PhD Candidate and Teaching Assistant
+* Aug 2022- May 2026: PhD Candidate and Teaching Assistant
   * University of Alabama
   * Instruct GY 101: Atmospheric Processes & Patterns
   * GY 102: Earth Surface Processes
@@ -47,11 +47,11 @@ Work experience
   * Fly drones to collect lake and river multispectral and hyper spectral data, archive and processing field and drone data.
   * Develop and test algorithms and software tools to processing remote sensing and field data, assist to prepare and write research reports and manuscripts.
   * Supervisor: Dr. Hongxing Liu
-* Nov 2019 - Jul 2022: Lecturer
+* Sep 2019 - Jul 2022: Lecturer
   * Kathmandu University
   * Teaching: Cadastre, Engineering and Construction Survey, Spatial Data Infrastructure, Database and Geoinformation Modelling for Land Administration, Problem Assessment Project, Final Independent Project, Engineering Project, Field Survey.
   * Research: Remote Sensing, GIS, Geoinformatics, Geomatics Engineering
-* Nov 2018 - Nov 2019: Head of Department
+* Nov 2018 - Sep 2019: Head of Department
   * Nepal Banepa Polytechnic Institute
   * Teaching: GIS, Remote Sensing, Photogrammetry, Survey Project Management, Survey Computation and Adjustment, Field Survey.
   * Research: Remote Sensing, GIS, Geomatics Engineering
